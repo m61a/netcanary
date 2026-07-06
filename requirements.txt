@@ -1,0 +1,8 @@
+# Phase 1 (this repo)
+scapy>=2.5.0
+
+# Phase 2-4 (used by upcoming modules — listed now so `pip install -r`
+# only needs to be run once as the repo grows)
+rich>=13.7.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
